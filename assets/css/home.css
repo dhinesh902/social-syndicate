@@ -1,5 +1,5 @@
 /* ============================================================
-   SOCIAL SYNDICATE — Home Page Styles (Nelgates Aesthetic)
+   SOCIAL SYNDICATE - Home Page Styles (Nelgates Aesthetic)
    ============================================================ */
 
 .hero {
@@ -124,7 +124,7 @@
 .hero__scroll { display: flex; align-items: center; justify-content: center; padding: 1.5rem; gap: 0.75rem; color: var(--grey-400); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; position: relative; z-index: 2; }
 .hero__scroll-line { width: 28px; height: 1px; background: var(--grey-200); }
 
-/* ── SERVICES GRID ── */
+/* -- SERVICES GRID -- */
 .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .service-cell { background: var(--ivory); border: 1px solid var(--grey-100); border-radius: var(--radius-lg); padding: 2.25rem; transition: all var(--duration-base) var(--ease); position: relative; overflow: hidden; box-shadow: var(--shadow-xs); }
 .service-cell:hover { background: var(--ng-navy-2); border-color: var(--ng-navy-2); transform: translateY(-4px); box-shadow: var(--shadow-lg); }
@@ -137,7 +137,7 @@
 .service-cell__arrow { position: absolute; bottom: 1.5rem; right: 1.5rem; width: 32px; height: 32px; border-radius: 50%; background: var(--white); color: var(--ng-blue); display: flex; align-items: center; justify-content: center; font-size: 0.875rem; opacity: 0; transform: translateX(-8px); transition: all var(--duration-base) var(--ease); }
 .service-cell:hover .service-cell__arrow { opacity: 1; transform: translateX(0); }
 
-/* ── ENGINEERING STANDARDS DARK PARALLAX STRIP ── */
+/* -- ENGINEERING STANDARDS DARK PARALLAX STRIP -- */
 .architecture-strip {
   background: linear-gradient(135deg, rgba(8, 4, 28, 0.96) 0%, rgba(14, 20, 55, 0.95) 60%, rgba(6, 18, 50, 0.98) 100%);
   color: var(--white); padding: 5.5rem 0; position: relative; overflow: hidden;
@@ -149,7 +149,7 @@
 .arch-metric__val { font-family: var(--font-serif); font-size: 2rem; font-weight: 800; line-height: 1.15; margin-bottom: 0.5rem; color: var(--white); }
 .arch-metric__desc { font-size: 0.875rem; color: rgba(255, 255, 255, 0.65); line-height: 1.6; }
 
-/* ── WHY CHOOSE US ── */
+/* -- WHY CHOOSE US -- */
 .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
 .why-item { background: var(--ivory); border-radius: var(--radius-md); padding: 2.5rem; display: flex; flex-direction: column; gap: 0.875rem; box-shadow: 0 2px 10px rgba(15, 27, 61, 0.06); transition: all var(--duration-base) var(--ease); }
 .why-item:hover { background: var(--ng-navy-2); transform: translateY(-3px); box-shadow: var(--shadow-lg); }
@@ -160,7 +160,7 @@
 .why-item:hover .why-item__title { color: var(--white); }
 .why-item:hover .why-item__desc { color: rgba(255, 255, 255, 0.78); }
 
-/* ── PORTFOLIO ── */
+/* -- PORTFOLIO -- */
 .portfolio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 .portfolio-card { position: relative; border-radius: var(--radius-xl); overflow: hidden; background: var(--white); border: 1px solid var(--grey-100); box-shadow: var(--shadow-md); transition: all var(--duration-slow) var(--ease); cursor: pointer; }
 .portfolio-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); border-color: var(--ng-blue-light); }
@@ -177,7 +177,7 @@
 .portfolio-card__tag { font-size: 0.75rem; font-weight: 600; color: var(--ng-blue); }
 .portfolio-card__title { font-family: var(--font-serif); font-size: 1.0625rem; font-weight: 700; color: var(--ng-navy); }
 
-/* ── PROCESS ── */
+/* -- PROCESS -- */
 .process-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; position: relative; }
 .process-step { background: var(--white); border: 1px solid var(--grey-100); border-radius: var(--radius-lg); padding: 1.75rem 1.25rem; text-align: center; box-shadow: var(--shadow-xs); transition: all var(--duration-base) var(--ease); }
 .process-step:hover { border-color: var(--ng-blue); transform: translateY(-4px); box-shadow: var(--shadow-md); }
@@ -186,11 +186,11 @@
 .process-step__title { font-family: var(--font-serif); font-size: 0.9375rem; font-weight: 700; color: var(--ng-navy); margin-bottom: 0.5rem; }
 .process-step__desc { font-size: 0.8125rem; color: var(--grey-500); line-height: 1.6; }
 
-/* ── TECH MARQUEE ── */
+/* -- TECH MARQUEE -- */
 .tech-item { display: flex; align-items: center; gap: 0.625rem; padding: 0.7rem 1.35rem; background: var(--ivory); border: 1px solid var(--grey-100); border-radius: var(--radius-pill); font-size: 0.9375rem; font-weight: 600; color: var(--ng-navy); white-space: nowrap; box-shadow: var(--shadow-xs); transition: all var(--duration-base) var(--ease); }
 .tech-item:hover { border-color: var(--ng-blue); background: var(--sky-soft); color: var(--ng-blue); transform: translateY(-2px); }
 
-/* ── TESTIMONIALS ── */
+/* -- TESTIMONIALS -- */
 .testimonials-track { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .testimonial-card { background: var(--white); border: 1px solid var(--grey-100); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-sm); transition: all var(--duration-base) var(--ease); position: relative; }
 .testimonial-card:hover { border-color: var(--ng-blue-light); box-shadow: var(--shadow-lg); transform: translateY(-4px); }
@@ -202,7 +202,7 @@
 .testimonial-card__role { font-size: 0.8125rem; color: var(--grey-400); margin-top: 0.125rem; }
 .testimonial-card__stars { position: absolute; top: 1.5rem; right: 1.5rem; color: #f59e0b; font-size: 0.8rem; letter-spacing: 1px; }
 
-/* ── CTA SECTION ── */
+/* -- CTA SECTION -- */
 .cta-section { background: linear-gradient(135deg, #0f1b3d 0%, #142a6d 60%, #1e3a8a 100%); border-radius: var(--radius-xl); padding: 4.5rem 3.5rem; text-align: center; position: relative; overflow: hidden; box-shadow: var(--shadow-xl); }
 .cta-section__glow { position: absolute; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(44, 190, 255, 0.25) 0%, transparent 70%); top: -220px; left: 50%; transform: translateX(-50%); pointer-events: none; }
 .cta-section__title { font-family: var(--font-serif); font-size: clamp(1.875rem, 3.8vw, 3rem); font-weight: 800; color: var(--white); letter-spacing: -0.025em; line-height: 1.15; margin-bottom: 1.125rem; position: relative; }
@@ -230,4 +230,95 @@
   .portfolio-card--featured .portfolio-card__visual { aspect-ratio: 4/3; }
   .cta-section { padding: 3rem 1.5rem; }
   .hero__meta { gap: 1.5rem; }
+}
+
+/* -- ENHANCED RESPONSIVE HOME LAYOUT -- */
+.section-header--split {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .hero__inner {
+    padding: 3rem 1.5rem 2rem;
+    gap: 2.5rem;
+  }
+
+  .hero__meta {
+    gap: 2rem;
+    margin-top: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero__inner {
+    padding: 2.5rem 1.25rem 1.75rem;
+  }
+
+  .hero__headline {
+    font-size: clamp(2rem, 8vw, 2.75rem);
+  }
+
+  .hero__meta {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 2rem;
+  }
+
+  .service-cell,
+  .why-item,
+  .testimonial-card {
+    padding: 1.75rem;
+  }
+
+  .section-header--split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__inner {
+    padding: 2rem 1rem 1.5rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .cta-section__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cta-section__actions .btn {
+    width: 100%;
+  }
+
+  .hero__meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+
+  .hero__meta-number {
+    font-size: 1.5rem;
+  }
+
+  .hero__meta-label {
+    font-size: 0.72rem;
+  }
 }

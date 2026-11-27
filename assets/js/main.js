@@ -1,15 +1,15 @@
 /* ============================================================
-   SOCIAL SYNDICATE — Global JavaScript
+   SOCIAL SYNDICATE - Global JavaScript
    Smooth scroll, nav, animations, cursor, page transitions
    ============================================================ */
 
 'use strict';
 
-// ── Utility ──
+// -- Utility --
 const $ = (s, ctx = document) => ctx.querySelector(s);
 const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
 
-// ── DOM Ready ──
+// -- DOM Ready --
 document.addEventListener('DOMContentLoaded', () => {
   initNav();
   initScrollProgress();
@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   markNavActive();
 });
 
-// ── NAV ──
+// -- NAV --
 function initNav() {
   const nav = $('.nav');
   if (!nav) return;
@@ -53,7 +53,7 @@ function initNav() {
   }
 }
 
-// ── MARK ACTIVE NAV LINK ──
+// -- MARK ACTIVE NAV LINK --
 function markNavActive() {
   const path = window.location.pathname;
   const page = path.split('/').pop().replace('.html', '') || 'index';
@@ -70,7 +70,7 @@ function markNavActive() {
   });
 }
 
-// ── SCROLL PROGRESS ──
+// -- SCROLL PROGRESS --
 function initScrollProgress() {
   const bar = $('.scroll-progress');
   if (!bar) return;
@@ -82,7 +82,7 @@ function initScrollProgress() {
   }, { passive: true });
 }
 
-// ── REVEAL ANIMATIONS ──
+// -- REVEAL ANIMATIONS --
 function initRevealAnimations() {
   const reveals = $$('.reveal');
   if (!reveals.length) return;
@@ -99,7 +99,7 @@ function initRevealAnimations() {
   reveals.forEach(el => io.observe(el));
 }
 
-// ── CUSTOM CURSOR ──
+// -- CUSTOM CURSOR --
 function initCursor() {
   if (window.innerWidth < 1024) return; // Skip on mobile
 
@@ -145,7 +145,7 @@ function initCursor() {
   });
 }
 
-// ── FAQ ACCORDION ──
+// -- FAQ ACCORDION --
 function initFAQ() {
   $$('.faq-question').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -161,7 +161,7 @@ function initFAQ() {
   });
 }
 
-// ── COUNTERS (number count-up) ──
+// -- COUNTERS (number count-up) --
 function initCounters() {
   const counters = $$('[data-count]');
   if (!counters.length) return;
@@ -189,7 +189,7 @@ function initCounters() {
   counters.forEach(el => io.observe(el));
 }
 
-// ── PAGE TRANSITION ──
+// -- PAGE TRANSITION --
 function initPageTransition() {
   const overlay = $('.page-transition');
   if (!overlay) return;
@@ -219,7 +219,7 @@ function initPageTransition() {
   });
 }
 
-// ── ACTIVE NAV on scroll (for single-page sections) ──
+// -- ACTIVE NAV on scroll (for single-page sections) --
 function initActiveNav() {
   // Only on pages with anchor sections
   const sections = $$('section[id]');
@@ -238,7 +238,7 @@ function initActiveNav() {
   sections.forEach(s => io.observe(s));
 }
 
-// ── MARQUEE pause on hover ──
+// -- MARQUEE pause on hover --
 document.addEventListener('DOMContentLoaded', () => {
   $$('.marquee-inner').forEach(el => {
     el.addEventListener('mouseenter', () => el.style.animationPlayState = 'paused');
@@ -246,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// ── CINEMATIC ENHANCEMENTS: Parallax, Spotlight, Filters, Forms ──
+// -- CINEMATIC ENHANCEMENTS: Parallax, Spotlight, Filters, Forms --
 document.addEventListener('DOMContentLoaded', () => {
   initHeroParallax();
   initSpotlightCards();
@@ -334,7 +334,7 @@ function showToast(message) {
     toast.className = 'toast';
     document.body.appendChild(toast);
   }
-  toast.innerHTML = `<span aria-hidden="true">✦</span><span>${message}</span>`;
+  toast.innerHTML = `<span aria-hidden="true">*</span><span>${message}</span>`;
   toast.classList.add('show');
   setTimeout(() => toast.classList.remove('show'), 4000);
 }
@@ -362,3 +362,28 @@ function initForms() {
     }
   });
 }
+
+// -- RESPONSIVE UX: Close mobile drawer on Escape or desktop resize --
+document.addEventListener('DOMContentLoaded', () => {
+  const hamburger = $('.nav__hamburger');
+  const mobileMenu = $('.nav__mobile');
+  if (!hamburger || !mobileMenu) return;
+
+  const closeMenu = () => {
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    mobileMenu.classList.remove('open');
+  };
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768 && mobileMenu.classList.contains('open')) {
+      closeMenu();
+    }
+  }, { passive: true });
+});
